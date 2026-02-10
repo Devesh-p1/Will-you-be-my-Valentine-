@@ -57,13 +57,25 @@ const messages = [
     "Are you sure?",
     "Really sure??",
     "Are you positive?",
-    "Pookie please...",
+    "I know I piss you off but still???",
     "Just think about it!",
-    "If you say no, I will be really sad...",
+    "My sugar plum yum yum, pleassseee",
     "I will be very sad...",
     "I will be very very very sad...",
+    "Ok youre pushing it now..",
     "Ok fine, I will stop asking...",
-    "Just kidding, say yes please! ❤️"
+    "Just kidding, say yes please! ❤️",
+    "OH NAH youre making me beg???",
+    "just click yes, it is so simple",
+    "PRETTY PLEASE! PRETTY PRETTY PLEASE SAY YES",
+    "Girl youre not real...",
+    "I know you love me just click yes",
+    "GOD WHAT DID I DO TO DESERVE THIS",
+    "Im on my knees say yes already 😭",
+    "Do you even want a valentines at this point?",
+    "the yes can't even get bigger...",
+    "SIKE NOT THIS TIME EITHER",
+    "You know what it loops until you say yes, I can wait..."
 ];
 
 let messageIndex = 0;
